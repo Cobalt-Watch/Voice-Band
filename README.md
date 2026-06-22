@@ -2,7 +2,9 @@
 
 **Open-source firmware for a screenless, push-to-talk voice wearable — built on the Seeed XIAO nRF52840 Sense.**
 
-[![Watch the demo](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](YOUTUBE_LINK)
+[![Watch the demo](https://img.youtube.com/vi/h-IMiWnr6Pg/maxresdefault.jpg)](https://youtu.be/h-IMiWnr6Pg)
+
+[Order your kit now](https://www.tindie.com/stores/cobalt-watch/)
 
 Press the button, speak, release. Voice Band turns a stamp-sized nRF52840 board
 into a wrist-worn voice input: the onboard PDM microphone records, the firmware
