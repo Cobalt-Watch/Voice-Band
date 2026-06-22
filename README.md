@@ -66,7 +66,7 @@ The firmware detects button gestures and reports them over BLE:
 
 ## Get one
 
-**[→ Buy the assembled band on Tindie](TINDIE_LINK)** — flashed, tested, ready to pair.
+**[→ Order your kit now](https://www.tindie.com/stores/cobalt-watch/)** — flashed, tested, ready to pair.
 Hand-assembled in small batches.
 
 Prefer to build your own? Everything you need is here and below.
@@ -98,6 +98,18 @@ This lets you write your own client without the companion app.
 To consume the stream on your client: read the `CVOX` header, decode the IMA ADPCM
 payload back to 16-bit PCM, and wrap it as WAV (or feed it directly to your STT
 engine). The exact header layout is defined in `include/` — see the audio headers.
+
+---
+
+## Bootloader & OTA updates
+
+The `bootloader/` folder contains a custom **OTAFIX** build of the Adafruit nRF52 bootloader that fixes a silent failure in wireless updates.
+
+- **Step 1 (optional):** cut the gold loop (J1) on the back of the board to disconnect the battery from always-on power.
+- **Step 2:** run `flash_otafix.ps1` to flash the bootloader over USB — once per board.
+- **Step 3:** use **nRF Connect for Mobile** to push firmware updates over the air, no cable needed.
+
+Full instructions: [bootloader/README.md](bootloader/README.md)
 
 ---
 
