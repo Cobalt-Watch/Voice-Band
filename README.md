@@ -75,9 +75,9 @@ Prefer to build your own? Everything you need is here and below.
 
 | Component | Reference | ~Price | Source |
 |---|---|---|---|
-| MCU board | Seeed XIAO nRF52840 **Sense** | ~€18 | [Seeed](SEEED_LINK) |
-| Battery | LiPo 110 mAh (3.7 V) | ~€6 | [link](BATTERY_LINK) |
-| Button | Momentary tactile push-button | ~€1 | [link](BUTTON_LINK) |
+| MCU board | Seeed XIAO nRF52840 **Sense** | ~€18 | [Seeed](https://www.seeedstudio.com/Seeed-XIAO-BLE-Sense-nRF52840-p-5253.html) |
+| Battery | LiPo 110 mAh (3.7 V) | ~€6 | [AliExpress](https://fr.aliexpress.com/item/1005009111487148.html) |
+| Button | Momentary tactile push-button | ~€1 | — |
 | Enclosure | 3D-printed case (STL on request) | ~€1 filament | — |
 | **Total** | | **~€26** | |
 
@@ -105,9 +105,9 @@ engine). The exact header layout is defined in `include/` — see the audio head
 
 The `bootloader/` folder contains a custom **OTAFIX** build of the Adafruit nRF52 bootloader that fixes a silent failure in wireless updates.
 
-- **Step 1 (optional):** cut the gold loop (J1) on the back of the board to disconnect the battery from always-on power.
-- **Step 2:** run `flash_otafix.ps1` to flash the bootloader over USB — once per board.
-- **Step 3:** use **nRF Connect for Mobile** to push firmware updates over the air, no cable needed.
+- **Note** Pre-assembled bands ship with the updated bootloader already flashed — no bootloader step is required. Just pair and use.
+- **Step 1:** run `flash_otafix.ps1` to flash the bootloader over USB — once per board.
+- **Step 2:** use **nRF Connect for Mobile** to push firmware updates over the air, no cable needed.
 
 Full instructions: [bootloader/README.md](bootloader/README.md)
 
