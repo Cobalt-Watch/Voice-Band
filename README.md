@@ -113,6 +113,15 @@ Full instructions: [bootloader/README.md](bootloader/README.md)
 
 ---
 
+## Next firmware: Zephyr and Cobalt Link
+
+[`firmware-zephyr/`](firmware-zephyr/README.md) is a rewrite on Zephyr that speaks
+Cobalt Link, the low-power link of the CB-91AI watch. It compiles and its logic is
+tested on a PC, but it has not run on a board yet: the firmware below stays the one to
+flash.
+
+---
+
 ## Build & flash
 
 ### Requirements
@@ -139,6 +148,7 @@ Voice-Band/
 │   ├── src/          # Sources (main loop, PDM capture, ADPCM, flash, button)
 │   ├── docs/         # User guide & technical notes
 │   └── platformio.ini
+├── firmware-zephyr/  # Next firmware: Zephyr and Cobalt Link (not run on a board yet)
 └── bootloader/       # nRF52840 bootloader (USB flashing + BLE/DFU updates)
 ```
 
