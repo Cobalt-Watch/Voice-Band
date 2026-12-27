@@ -1,0 +1,18 @@
+# Workspace of the Zephyr firmware of the Voice Band: Zephyr and only the
+# modules it uses, at the versions of the CB-91AI watch, whose sources it shares.
+#
+#   west init -m https://github.com/cobalt-watch/voice-band --mf firmware-zephyr/west.yml <workspace>
+manifest:
+  projects:
+    - name: zephyr
+      url: https://github.com/zephyrproject-rtos/zephyr
+      revision: v4.4.2
+      import:
+        name-allowlist:
+          - cmsis
+          - cmsis_6
+          - hal_nordic
+          - liblc3
+          - mbedtls
+          - segger
+          - tf-psa-crypto

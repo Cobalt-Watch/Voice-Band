@@ -1,0 +1,5 @@
+# Building blocks shared with the CB-91AI watch, as a Zephyr module.
+name: cb91ai_lib
+build:
+  cmake: .
+  kconfig: Kconfig

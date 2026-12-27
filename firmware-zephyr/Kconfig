@@ -1,0 +1,49 @@
+# Copyright (c) 2026 COBALT Technologies
+# SPDX-License-Identifier: Apache-2.0
+#
+# Behaviour of the band. The options shared with the CB-91AI watch keep its
+# names, so that the shared sources stay the same on both sides.
+
+config CB91AI_WATCH_ADV_ALWAYS
+	bool "Advertise all the time, slowly (development)"
+	help
+	  The product keeps its radio silent and advertises for a reason only
+	  (a note, a click, a phone to pair). The development build advertises
+	  for good, so that a PC always finds the band.
+
+config CB91AI_WATCH_LINK_OPEN
+	bool "Cobalt Link without pairing (development)"
+	help
+	  The product serves an encrypted link only. The development build
+	  opens it, for tools/cobalt_link.py. Never in the product.
+
+config CB91AI_WATCH_DEBUG_TAKE
+	bool "Takes started by the PC harness (development)"
+	help
+	  Cobalt Link key 0x7F: a take of a set length, as if the button had
+	  been held (tools/cobalt_link.py hundred). Never in the product.
+
+config CB91AI_WATCH_DEBUG_TRIAL
+	bool "The trial of the calls (development)"
+	depends on CB91AI_WATCH_ADV_ALWAYS
+	help
+	  Cobalt Link key 0x7A: for a time the PC sets, the radio behaves as the
+	  product's and each call is timed to the connection of the phone.
+
+config CB91AI_WATCH_NOTE_MAX_S
+	int "The longest note, in seconds"
+	default 120
+	range 10 300
+	help
+	  A note lasts as long as the button is held, up to this long. The band
+	  keeps this much flash erased ahead of the notes.
+
+config VOICE_BAND_EMPTY_MV
+	int "The battery under which the band switches itself off, in mV"
+	default 3300
+	range 3000 3600
+	help
+	  Read at rest, twice in a row, without USB. The notes stay in the flash;
+	  the button or USB starts the band again.
+
+source "Kconfig.zephyr"
